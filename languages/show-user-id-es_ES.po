@@ -1,0 +1,11 @@
+msgid ""
+msgstr "Project-Id-Version: Show User ID 1.0.1\nLanguage: es_ES\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Display the user ID in the Users table."
+msgstr "Muestra el ID del usuario en la tabla de usuarios."
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Show User ID"
+msgstr "Mostrar el ID de usuario"

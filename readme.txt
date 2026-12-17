@@ -3,8 +3,8 @@ Contributors: carlosmr96
 Donate link: https://www.paypal.me/carlosmr96/5
 Tags: show, display, user, id, field
 Requires at least: 4.0
-Tested up to: 6.1.1
-Stable tag: 4.3
+Tested up to: 7.2
+Stable tag: 1.0.1
 Requires PHP: 5.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -43,8 +43,15 @@ To see the IDs of the users you have to go to WordPress dashboard and then click
 
 == Changelog ==
 
+= 1.0.1 =
+* Maintenance candidate: validation, compatibility handling, accessibility, translations and release metadata.
+
+
 == Upgrade Notice ==
 
 == Features ==
 
 * Displays the user ID at Users table
+== Maintenance notes ==
+
+This version is a maintenance candidate pending validation before publication.
